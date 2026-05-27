@@ -26,5 +26,5 @@
 
 int task04(int number) {
 	number = number < 0 ? -number : number;
-	return (number % 100) / 100;
+	return (number % 1000) / 100;
 }
